@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/guide-cleaning-home-dubai-2/sitemap.xml
